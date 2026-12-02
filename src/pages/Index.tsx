@@ -1,12 +1,9 @@
 import React, { useEffect } from 'react';
 import Hero from '@/components/Hero';
-import Agenda from '@/components/Agenda';
 import Speakers from '@/components/speakers/Speakers';
 import Gallery from '@/components/Gallery';
 import { useLocation } from 'react-router-dom';
-import BecomeSponsor from '@/components/BecomeSponsor';
 import Sponsors from '@/components/Sponsors';
-import VenueMap from '@/components/VenueMap';
 import Organizers from '@/components/Organizers';
 import CommunityAllies from '@/components/CommunityAllies';
 
@@ -15,10 +12,7 @@ const STRIPE_ITEMS = [
   '1 DÍA · 4 TRACKS',
   '30+ CHARLAS',
   '6 COMUNIDADES',
-  '$650 MXN',
   'COMIDA INCLUIDA',
-  'HOLIDAY INN GUADALAJARA EXPO',
-  'SÁB 28 NOV',
 ];
 
 const Stripe = () => {
@@ -59,14 +53,8 @@ const Index = () => {
       <div className="desktop-wrap">
         <Hero />
         <Stripe />
-        <section id="agenda">
-          <Agenda />
-        </section>
         <section id="speakers">
           <Speakers />
-        </section>
-        <section id="sede">
-          <VenueMap />
         </section>
         <section id="sponsors">
           <Sponsors />
@@ -78,9 +66,6 @@ const Index = () => {
           <CommunityAllies />
         </section>
         <Gallery />
-        <section id="patrocinadores">
-          <BecomeSponsor />
-        </section>
       </div>
     </div>
   );
