@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/4808a021-c77b-4e9d-a27e-65ab4263e38b.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "6f7495e0520b6658",
+    "identity": "sha256$bd17433fb975eae2c6a40086a76a9bdbfc06318e87bd30afc288d3ac0a6770c8"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/4808a021-c77b-4e9d-a27e-65ab4263e38b.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Jairo Escobar participó como speaker en Posadev 2026."
+    }
+  ]
+}
