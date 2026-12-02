@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/ea25d9b9-c086-42ea-bbe5-d4b1e75b4d11.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "3b6e4f81d58ae5bf",
+    "identity": "sha256$76dff5ed21db5502542b0a802903b5db0442f78a81d68233de21d721061edbef"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/ea25d9b9-c086-42ea-bbe5-d4b1e75b4d11.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Emmanuel Ruiz participó como speaker en Posadev 2026."
+    }
+  ]
+}

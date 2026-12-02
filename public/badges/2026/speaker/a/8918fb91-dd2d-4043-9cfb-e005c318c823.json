@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/8918fb91-dd2d-4043-9cfb-e005c318c823.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "1fe294eb8249a942",
+    "identity": "sha256$51a01e008444cd094119dc1f1388f99a0f2a75f6cdc70c2052d80e3dc14cbfb8"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/8918fb91-dd2d-4043-9cfb-e005c318c823.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Ivan Galaviz participó como speaker en Posadev 2026."
+    }
+  ]
+}

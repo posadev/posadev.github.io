@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/352f203b-7aa2-475b-a627-48716d3bbd43.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "ea11006fb64efe46",
+    "identity": "sha256$e9847fef01c2a797edc68141986ec1f5d7e07233cf48a8b39287d2ab1349cd5c"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/352f203b-7aa2-475b-a627-48716d3bbd43.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Miguel Barajas participó como speaker en Posadev 2026."
+    }
+  ]
+}

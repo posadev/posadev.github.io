@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/ce828c56-6ce4-4000-be95-eee8ecc477bd.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "f8d50f70e17b27cc",
+    "identity": "sha256$465104a0221c788f2376936e459d58b78c50f4ad4cff51e6550ed9ab105fa783"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/ce828c56-6ce4-4000-be95-eee8ecc477bd.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Gustavo Barron participó como speaker en Posadev 2026."
+    }
+  ]
+}

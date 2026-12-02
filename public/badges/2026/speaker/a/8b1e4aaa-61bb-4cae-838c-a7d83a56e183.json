@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/8b1e4aaa-61bb-4cae-838c-a7d83a56e183.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "f60118fe9884e51d",
+    "identity": "sha256$c0c8e8af29200f344b3649fab315cb8a06fe648fb44cdd245ada008220d452ae"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/8b1e4aaa-61bb-4cae-838c-a7d83a56e183.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Gustavo A. Bonilla participó como speaker en Posadev 2026."
+    }
+  ]
+}

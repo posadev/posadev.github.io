@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/9803472b-208a-47f3-94c9-36d4aa1b75a1.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "63e8ae26e3be1129",
+    "identity": "sha256$c7f4613648030ef6137ae6ead193238c51c81547501d6242980cbbeb0b1d4801"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/9803472b-208a-47f3-94c9-36d4aa1b75a1.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Gustavo Reynaga participó como speaker en Posadev 2026."
+    }
+  ]
+}

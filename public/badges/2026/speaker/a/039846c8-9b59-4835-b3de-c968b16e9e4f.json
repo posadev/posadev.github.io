@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/039846c8-9b59-4835-b3de-c968b16e9e4f.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "93705372bc23e922",
+    "identity": "sha256$23c5c1cc1eafae6112450ca1e861134a54f333bf24422eaed1639ce313e3b058"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/039846c8-9b59-4835-b3de-c968b16e9e4f.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Alejandra Fierro participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/c5526416-a3d4-4024-ae7f-c5f02bf770a0.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "4fea7cfcfbeace20",
+    "identity": "sha256$a8cb5581c7031b28762c7ba9af4bcd0fb1ab82d5d5389fb5940ecfa49b7a546c"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/c5526416-a3d4-4024-ae7f-c5f02bf770a0.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Jesus Acevedo participó como speaker en Posadev 2026."
+    }
+  ]
+}

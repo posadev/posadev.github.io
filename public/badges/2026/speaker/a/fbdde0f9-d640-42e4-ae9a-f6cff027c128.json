@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/fbdde0f9-d640-42e4-ae9a-f6cff027c128.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "79fcc62a98a827dd",
+    "identity": "sha256$3c7acd857cb252b558fad48f7381947a3dc62654153a1454575f2669fd8e2e45"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/fbdde0f9-d640-42e4-ae9a-f6cff027c128.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Omar Parra participó como speaker en Posadev 2026."
+    }
+  ]
+}

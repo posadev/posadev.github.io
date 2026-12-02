@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/8bcb5b07-cbc2-4278-9679-7e64135f22ad.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "c928c41d39b3a7b3",
+    "identity": "sha256$30be3b4f0501600d9f171268cee5f49f997837801697f421daf42b000d7edf06"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/8bcb5b07-cbc2-4278-9679-7e64135f22ad.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Ricardo Cruz Ambrosio participó como speaker en Posadev 2026."
+    }
+  ]
+}

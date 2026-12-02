@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/e0f2abee-622a-4c21-b9b9-62dba6160442.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9347e810e1320653",
+    "identity": "sha256$22129d01bd7ffb97d62131155c3840b2d99d2ce2f081e8a3825dd7d5c344c28f"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/e0f2abee-622a-4c21-b9b9-62dba6160442.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Astrid Bernaga participó como speaker en Posadev 2026."
+    }
+  ]
+}

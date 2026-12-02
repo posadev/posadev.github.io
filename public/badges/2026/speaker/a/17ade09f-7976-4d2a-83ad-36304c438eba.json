@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/17ade09f-7976-4d2a-83ad-36304c438eba.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9b9b7ee970d46a7b",
+    "identity": "sha256$5201b2e1377a0e0ba35d9b9b8d44db39eb2959fd43a15f7564d1ca8f0a4bdcb9"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/17ade09f-7976-4d2a-83ad-36304c438eba.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Armando Herra participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/f72cdb90-3f03-4253-9917-dac8d2305151.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "bc8ed56a1356646c",
+    "identity": "sha256$d11e055d62828fc5ffe09174c83023e1d129cf03fe681533d743d948f2b04773"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/f72cdb90-3f03-4253-9917-dac8d2305151.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Areli Octavio Solis Espitia participó como speaker en Posadev 2026."
+    }
+  ]
+}

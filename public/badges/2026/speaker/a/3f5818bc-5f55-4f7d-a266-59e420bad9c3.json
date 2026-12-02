@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/3f5818bc-5f55-4f7d-a266-59e420bad9c3.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "b63f8bd409b60bcd",
+    "identity": "sha256$1235c7e5422ac889b8b9609f274bb89441d985eecc7778de4476c7cc2a5bdf30"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/3f5818bc-5f55-4f7d-a266-59e420bad9c3.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Adolfo Cabrera participó como speaker en Posadev 2026."
+    }
+  ]
+}

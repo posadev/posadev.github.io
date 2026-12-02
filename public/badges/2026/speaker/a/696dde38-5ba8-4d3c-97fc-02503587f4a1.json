@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/696dde38-5ba8-4d3c-97fc-02503587f4a1.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "ddf411626bd3bcb8",
+    "identity": "sha256$fad95f5e599f2f672b13846d31fc6a8bfab82ebf5b6c758eff69d9e229ce419d"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/696dde38-5ba8-4d3c-97fc-02503587f4a1.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Hugo Hernandez participó como speaker en Posadev 2026."
+    }
+  ]
+}

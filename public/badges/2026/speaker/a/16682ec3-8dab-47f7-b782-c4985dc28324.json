@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/16682ec3-8dab-47f7-b782-c4985dc28324.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9345b0f4224bdd57",
+    "identity": "sha256$e7da2efad64c6f6a658710d9a19512200f92a6567daea51a6e9e467ffe9ea295"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/16682ec3-8dab-47f7-b782-c4985dc28324.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Frank Zeyda participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Issuer",
+  "id": "https://posadev.org/badges/issuer.json",
+  "name": "Posadev",
+  "url": "https://posadev.org/",
+  "image": "https://posadev.org/badges/posadev-logo.png",
+  "description": "Encuentro de fin de año de las comunidades tecnológicas en Guadalajara, Jalisco. comunidades.join()"
+}

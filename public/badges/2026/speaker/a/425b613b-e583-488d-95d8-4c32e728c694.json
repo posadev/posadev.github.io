@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/425b613b-e583-488d-95d8-4c32e728c694.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9846d904e5f1d728",
+    "identity": "sha256$a3674fb8b8b7549e2dde8cb534ea5e6185594672e66346486234e645de551a1b"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/425b613b-e583-488d-95d8-4c32e728c694.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Rockzy Contreras participó como speaker en Posadev 2026."
+    }
+  ]
+}

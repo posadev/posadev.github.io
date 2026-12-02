@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/b45ac540-9361-4ae4-aba3-36e5063f4c81.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "05a2d9566b8e3428",
+    "identity": "sha256$8216c72457860d51bb6f00618ca6f20bfdf1adbed3ba3dcde72d8e5f234c805b"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/b45ac540-9361-4ae4-aba3-36e5063f4c81.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Ana Jazmín Sossa participó como speaker en Posadev 2026."
+    }
+  ]
+}

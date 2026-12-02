@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/62ab1f1c-23c6-4b48-914b-39932ad4c761.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "c1d242d6c5ab8111",
+    "identity": "sha256$8d76c59c03d743389321879f160a410077792eca4ad93a64dd2a31f275464dc5"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/62ab1f1c-23c6-4b48-914b-39932ad4c761.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Alex Callejas participó como speaker en Posadev 2026."
+    }
+  ]
+}

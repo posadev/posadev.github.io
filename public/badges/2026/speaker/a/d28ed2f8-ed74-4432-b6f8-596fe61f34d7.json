@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/d28ed2f8-ed74-4432-b6f8-596fe61f34d7.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "25a36a49b2390a1a",
+    "identity": "sha256$4ec10b3c675c4a09290e8b65350026d798fa03c0ba0e42baa42279fcada2152d"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/d28ed2f8-ed74-4432-b6f8-596fe61f34d7.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Daniela Contreras participó como speaker en Posadev 2026."
+    }
+  ]
+}
