@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/55a15877-d276-4f77-83a6-c53833e17784.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9c9d718998b219bb",
+    "identity": "sha256$7f10773616fb73fb9c518f6c6109f1d0103a80ee3f0c2e5d7ab8a0cf8aea86d9"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/55a15877-d276-4f77-83a6-c53833e17784.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Marcos Simental participó como speaker en Posadev 2026."
+    }
+  ]
+}

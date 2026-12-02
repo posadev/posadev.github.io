@@ -1,0 +1,20 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://posadev.org/badges/2026/speaker/badge.json",
+  "name": "Speaker Posadev 2026",
+  "description": "Reconoce a las personas que compartieron su conocimiento como speakers en Posadev 2026, el evento de las comunidades para la comunidad en Guadalajara, Jalisco. Gracias infinitas.",
+  "image": "https://posadev.org/badges/2026/speaker/badge.png",
+  "criteria": {
+    "id": "https://posadev.org/badges/2026/speaker/#criterios",
+    "narrative": "Haber impartido una charla, taller o panel aceptado en el programa oficial de Posadev 2026 y haberlo presentado durante el evento."
+  },
+  "issuer": "https://posadev.org/badges/issuer.json",
+  "tags": [
+    "posadev",
+    "speaker",
+    "comunidad",
+    "tecnología",
+    "2026"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/1d188bd6-31cf-4c0c-9c7d-77574aecf029.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "f50b8651d23b8246",
+    "identity": "sha256$0de2eaada908344aa1270b19513be2a703574cbea95ae70395df5aa62a022a89"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/1d188bd6-31cf-4c0c-9c7d-77574aecf029.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Israel Garcia Herrera participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/d28b15f5-d914-42cf-b27c-b0a70e8dfea1.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "82666368a03ad184",
+    "identity": "sha256$185d6a90847e47d3f27b98f498d9ebd8fc1b00be6e7b029289e07bb8b4db6b1d"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/d28b15f5-d914-42cf-b27c-b0a70e8dfea1.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Luis Pereida participó como speaker en Posadev 2026."
+    }
+  ]
+}

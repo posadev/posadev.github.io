@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/31109501-70fd-47f5-8b10-57e5e93b817e.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "d88f405f7fc465b1",
+    "identity": "sha256$70331351a426fe65f379f71fe256a293521981af2484567f057932d524150229"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/31109501-70fd-47f5-8b10-57e5e93b817e.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Pedro Chavez participó como speaker en Posadev 2026."
+    }
+  ]
+}

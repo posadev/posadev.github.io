@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/580f2204-fbae-4ea0-b9f8-b6e312376ebd.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "4cbb2cb0e12f5fa0",
+    "identity": "sha256$56f0e0be5abf71026e04881cd61a673d4cb75e7c589857ef32517abb17c45d7b"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/580f2204-fbae-4ea0-b9f8-b6e312376ebd.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Vladimir Govorukhin participó como speaker en Posadev 2026."
+    }
+  ]
+}

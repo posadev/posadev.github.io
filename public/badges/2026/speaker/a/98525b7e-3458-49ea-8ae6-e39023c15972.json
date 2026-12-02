@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/98525b7e-3458-49ea-8ae6-e39023c15972.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "7300b2ee261f9f90",
+    "identity": "sha256$8e449400b9010d0a34575ecfd2e3045040462c42d7a84fa27055df096854ab4c"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/98525b7e-3458-49ea-8ae6-e39023c15972.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Diana Nayibi Alemán Rojas participó como speaker en Posadev 2026."
+    }
+  ]
+}

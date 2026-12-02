@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/a37329e4-c4ae-4177-859c-1c76619e1097.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "317bcae8fc484dc2",
+    "identity": "sha256$d34de3e57f37c5523e1c4b52a1bcf2cbf19eba9b5c589bcdd091dfe4bdcf878c"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/a37329e4-c4ae-4177-859c-1c76619e1097.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Juan Jose Ortiz del Toro participó como speaker en Posadev 2026."
+    }
+  ]
+}

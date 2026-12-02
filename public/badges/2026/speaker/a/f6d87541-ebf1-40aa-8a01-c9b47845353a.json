@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/f6d87541-ebf1-40aa-8a01-c9b47845353a.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "259a6e35a80111e3",
+    "identity": "sha256$9721c0713ee14eef3437822c1ee9c315ece76697869b0c692de2acaa54398529"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/f6d87541-ebf1-40aa-8a01-c9b47845353a.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Lola Cervantes Araujo participó como speaker en Posadev 2026."
+    }
+  ]
+}

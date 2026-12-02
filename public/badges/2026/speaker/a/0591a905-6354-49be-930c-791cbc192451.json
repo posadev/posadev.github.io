@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/0591a905-6354-49be-930c-791cbc192451.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "623cc4277b1cafcc",
+    "identity": "sha256$33b0e5d566bd8e2f666a289430b2e92e7e6bc0fb111ef6ea156e8aad99b50dfc"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/0591a905-6354-49be-930c-791cbc192451.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Soundarya A participó como speaker en Posadev 2026."
+    }
+  ]
+}

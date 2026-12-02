@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/96d692b5-0958-4193-8000-302bcaa722e0.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "9a57497d3d08181d",
+    "identity": "sha256$754912d75dfa690a5c04e4fc8d00168322afd4da3ea6edf72cdad8b7c4d77fed"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/96d692b5-0958-4193-8000-302bcaa722e0.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Enrique Devars participó como speaker en Posadev 2026."
+    }
+  ]
+}

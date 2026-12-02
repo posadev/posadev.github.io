@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/625b0c50-35f8-474b-8742-f3f225b579e9.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "75dd556e67ccc6fa",
+    "identity": "sha256$e17f5fa3b449213f96e03659342b3efbd016174950553ca08b389f5856210947"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/625b0c50-35f8-474b-8742-f3f225b579e9.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Yaslie Chávez participó como speaker en Posadev 2026."
+    }
+  ]
+}

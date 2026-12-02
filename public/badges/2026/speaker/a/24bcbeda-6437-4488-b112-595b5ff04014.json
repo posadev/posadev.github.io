@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/24bcbeda-6437-4488-b112-595b5ff04014.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "cfd46bdcdaa86387",
+    "identity": "sha256$f8a3cfdb5aae2c0b066169cde973c41b7fb4d1039f22c66c905398743e02d812"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/24bcbeda-6437-4488-b112-595b5ff04014.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Ivan Chavero participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/9e36af42-3cbe-400d-a2f6-b9485083ad16.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "b79f2ed8f0bcf3ae",
+    "identity": "sha256$74032de7a3682b1179a5a8cbbd38416443e47869a3556af859be42df41155bff"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/9e36af42-3cbe-400d-a2f6-b9485083ad16.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Pablo Esteban Salazar Marquez participó como speaker en Posadev 2026."
+    }
+  ]
+}

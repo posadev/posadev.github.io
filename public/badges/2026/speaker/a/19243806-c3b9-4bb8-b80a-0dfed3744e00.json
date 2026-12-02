@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/19243806-c3b9-4bb8-b80a-0dfed3744e00.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "d57f7748cb388176",
+    "identity": "sha256$fa1069ee3f114f91add18da927970da824aea84953a811b0fb18b5af92679e15"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/19243806-c3b9-4bb8-b80a-0dfed3744e00.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Rolando Carrasco participó como speaker en Posadev 2026."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/9dc5b9ac-84ed-4733-b92e-be5fcadb3d49.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "6ae09ac84ffc50c7",
+    "identity": "sha256$617b4f44a48cb70bab8c635c326a78017514cd95fbf4b41125c0202a916eb061"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-01T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/9dc5b9ac-84ed-4733-b92e-be5fcadb3d49.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Badge de prueba para validar el envío por correo antes de mandarlo a los speakers reales."
+    }
+  ]
+}
