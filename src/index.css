@@ -976,7 +976,7 @@
 
 .sponsor-tier-box {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-around;
-  gap: 24px; border: 2px solid var(--ink); background: var(--paper);
+  gap: 48px; border: 2px solid var(--ink); background: var(--paper);
   padding: 28px 24px; box-shadow: var(--win-shadow-sm);
 }
 .sponsor-item { display: flex; align-items: center; justify-content: center; }
