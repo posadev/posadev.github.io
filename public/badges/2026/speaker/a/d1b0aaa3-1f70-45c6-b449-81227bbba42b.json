@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/d1b0aaa3-1f70-45c6-b449-81227bbba42b.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "a280a08c68d039fe",
+    "identity": "sha256$24a890b9fde1389a9c9e21b7e31b9c48b6895f8ad34febbc02bb463a00175d1a"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/d1b0aaa3-1f70-45c6-b449-81227bbba42b.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Gabriela Lopez participó como speaker en Posadev 2026."
+    }
+  ]
+}

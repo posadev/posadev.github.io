@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/2197c07e-599a-4bc0-8988-05bf2396b06c.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "cecbc570acd12692",
+    "identity": "sha256$04f517aeebb59427c70f1ae4fd5ecd47fa679f80504c8f8c95a0edd5886cc17d"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/2197c07e-599a-4bc0-8988-05bf2396b06c.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Daniela Santana participó como speaker en Posadev 2026."
+    }
+  ]
+}

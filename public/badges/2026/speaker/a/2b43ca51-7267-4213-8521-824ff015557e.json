@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://posadev.org/badges/2026/speaker/a/2b43ca51-7267-4213-8521-824ff015557e.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "76b7327b0efffe40",
+    "identity": "sha256$8bc07ad17b5257131107ff058f9a2565a8839e846b69c274508f63ece9059b38"
+  },
+  "badge": "https://posadev.org/badges/2026/speaker/badge.json",
+  "issuedOn": "2026-12-02T00:00:00-06:00",
+  "image": "https://posadev.org/badges/2026/speaker/a/2b43ca51-7267-4213-8521-824ff015557e.png",
+  "verification": {
+    "type": "hosted"
+  },
+  "evidence": [
+    {
+      "narrative": "Francisco Terrazas participó como speaker en Posadev 2026."
+    }
+  ]
+}
